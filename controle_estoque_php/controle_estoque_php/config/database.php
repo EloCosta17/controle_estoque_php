@@ -2,10 +2,10 @@
 // As credenciais locais ficam em config/local.php, arquivo ignorado pelo Git.
 // Se local.php ainda não existir, os valores abaixo são usados como padrão.
 $config = [
-    'host' => '127.0.0.1',
+    'host' => '192.168.0.39',
     'dbname' => 'controle_estoque',
     'username' => 'estoque_user',
-    'password' => 'SUA_SENHA_AQUI'
+    'password' => 'Eca20081707'
 ];
 
 $localConfig = __DIR__ . '/local.php';
